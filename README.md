@@ -1,39 +1,4 @@
-# 🏠 EasyProp - Modern Real Estate Dashboard
 
-A stunning, highly animated client dashboard for EasyProp, a real estate listing and management platform. Built with React, Framer Motion, and modern web technologies.
-
-## ✨ Features
-
-### 🎨 Modern UI/UX
-- **Stunning Animations**: Powered by Framer Motion for smooth, professional animations
-- **Dark/Light Mode**: Seamless theme switching with animated transitions
-- **Responsive Design**: Optimized for desktop, tablet, and mobile devices
-- **Gradient Designs**: Beautiful gradient backgrounds and components
-
-### 🏠 Property Management
-- **Add Property**: Multi-step animated form with drag & drop image upload
-- **My Properties**: Grid/List view with advanced filtering and sorting
-- **Property Analytics**: Interactive charts showing views, inquiries, and performance
-- **Status Management**: Track property status (Active, Pending, Sold, etc.)
-
-### 📊 Dashboard Analytics
-- **Overview Cards**: Animated stats cards with trend indicators
-- **Performance Charts**: Line charts, area charts, and pie charts using Recharts
-- **Real-time Data**: Live updates on property views and inquiries
-- **Revenue Tracking**: Monitor earnings and conversion rates
-
-### 💬 Lead Management
-- **Leads & Inquiries**: Comprehensive lead tracking system
-- **Contact Management**: Email, phone, and message integration
-- **Lead Scoring**: Priority and rating system for leads
-- **Status Tracking**: New, Contacted, Qualified, Converted pipeline
-
-### 🎯 Advanced Features
-- **Multi-step Forms**: Smooth step-by-step property addition
-- **Image Upload**: Drag & drop with preview functionality
-- **Search & Filter**: Advanced filtering across all sections
-- **Notifications**: Animated notification system
-- **Profile Management**: User settings and preferences
 
 ## 🚀 Getting Started
 
